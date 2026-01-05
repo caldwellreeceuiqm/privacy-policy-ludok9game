@@ -5,11 +5,11 @@
 }
 
 :root {
-  --bg: linear-gradient(to bottom, #09f06190, #f5d10590, #f10c1f90, #053ffd90);
+  --bg: #2c2b2b;
   --bg-secondary: #2a2a2a;
   --text-primary: #ffffff;
   --text-secondary: #e0e0e0;
-  --text-tertiary: #031472;
+  --text-tertiary: #a4abd6;
   --accent: #404040;
   --button-primary: #333333;
   --button-primary-hover: #404040;
@@ -121,7 +121,7 @@ nav a:hover {
   pointer-events: auto;
 }
 
-.carousel-label {
+/* .carousel-label {
   margin-top: 1.5rem;
   text-align: center;
   font-family: "Poppins", sans-serif;
@@ -136,7 +136,7 @@ nav a:hover {
   border: 2px solid rgba(138, 99, 140, 0.8);
   display: none;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
-}
+} */
 
 #current-animal {
   display: inline-block;
@@ -339,7 +339,7 @@ h1 {
 }
 
 .footer-note a {
-  color: #025802;
+  color: #a4dba4;
   text-decoration: none;
 }
 
